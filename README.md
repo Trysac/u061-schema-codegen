@@ -1,7 +1,6 @@
 # schema-codegen
 
-[![PyPI version](https://img.shields.io/pypi/v/trysac-schema-codegen)](https://pypi.org/project/trysac-schema-codegen/)
-[![License: MIT](https://img.shields.io/pypi/l/trysac-schema-codegen)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![CI](https://github.com/Trysac/u061-schema-codegen/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u061-schema-codegen/actions/workflows/ci.yml)
 
 Generate Pydantic v2 models and TypeScript types from one JSON Schema model graph, injection-safe, with a CI check mode for stale outputs.
@@ -12,10 +11,12 @@ Services that share event or API payloads between Python and TypeScript maintain
 
 ## Install
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```sh
-pip install trysac-schema-codegen
+pip install "git+https://github.com/Trysac/u061-schema-codegen"
 # or
-uv add trysac-schema-codegen
+uv add "git+https://github.com/Trysac/u061-schema-codegen"
 ```
 
 Requires Python 3.10 or newer. No runtime dependencies. Pydantic is not needed to run the generator.
